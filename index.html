@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Prajakta Prasad Avachat" />
+    <meta
+      name="description"
+      content="Professional portfolio - Product Operations, Data Analytics, Software Development"
+    />
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <title>Prajakta Avachat - Portfolio</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      /* Animated Background */
+      @keyframes float {
+        0%, 100% { transform: translateY(0px) rotate(0deg); }
+        50% { transform: translateY(-20px) rotate(180deg); }
+      }
+
+      .animated-bg {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+        pointer-events: none;
+      }
+
+      .floating-orb {
+        position: absolute;
+        border-radius: 50%;
+        background: radial-gradient(circle at 30% 30%, rgba(129, 140, 248, 0.3), rgba(99, 102, 241, 0.1));
+        animation: float 6s ease-in-out infinite;
+        filter: blur(40px);
+      }
+
+      .orb-1 { width: 300px; height: 300px; top: 10%; left: 5%; animation-delay: 0s; }
+      .orb-2 { width: 250px; height: 250px; top: 50%; right: 10%; animation-delay: 2s; background: radial-gradient(circle at 30% 30%, rgba(236, 72, 153, 0.2), rgba(236, 72, 153, 0.05)); }
+      .orb-3 { width: 200px; height: 200px; bottom: 20%; left: 20%; animation-delay: 4s; background: radial-gradient(circle at 30% 30%, rgba(34, 211, 238, 0.2), rgba(34, 211, 238, 0.05)); }
+    </style>
+  </head>
+  <body class="dark-mode">
+    <!-- Animated Background -->
+    <div class="animated-bg">
+      <div class="floating-orb orb-1"></div>
+      <div class="floating-orb orb-2"></div>
+      <div class="floating-orb orb-3"></div>
+    </div>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top border-bottom">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Prajakta Avachat's Portfolio</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="quote-banner">
+      <div class="container">
+        <div class="text-center text-white py-5">
+          <h3 class="mb-3 fw-light fst-italic">
+            "Data will talk to you if you're willing to listen."
+          </h3>
+          <p class="mb-0 opacity-75">- Jim Bergeson</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="hero-section">
+      <div class="container">
+        <h1 style="font-size: 2.2rem; font-weight: 700; color: #0f172a; margin-bottom: 1rem;">Prajakta Prasad Avachat</h1>
+        <p class="lead text-muted mb-4">
+          Data Engineering, AI, Product Ops & Analytics, Software Development
+        </p>
+
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7">
+            <div class="summary-box mb-4">
+              <p class="mb-3" style="font-size: 1.05rem; font-weight: 500; color: #1e293b; line-height: 1.6;">
+                Building the future of data. AI systems, semantic search, real-time pipelines - I architect solutions that blend precision engineering with human-centered design.
+              </p>
+
+              <p class="mb-0" style="font-size: 0.95rem; color: #64748b; line-height: 1.6;">
+                3+ years shipping AI and data systems at scale. Currently building intelligent platforms that turn insights into action.
+              </p>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2">
+              <a href="mailto:avachat.pr@northeastern.edu" class="btn btn-outline-dark">Email</a>
+              <a
+                href="https://linkedin.com/in/prajakta-avachat"
+                class="btn btn-outline-dark"
+                target="_blank"
+                >LinkedIn</a
+              >
+              <a href="https://github.com/prajakta2801" class="btn btn-outline-dark" target="_blank"
+                >GitHub</a
+              >
+              <a href="documents/Resume_Prajakta_Avachat.pdf" class="btn btn-primary" download
+                >Download Resume</a
+              >
+            </div>
+          </div>
+
+          <div class="col-lg-5 text-center">
+            <img
+              src="images/profile.jpeg"
+              alt="Professional headshot of Prajakta Prasad Avachat"
+              class="img-fluid rounded-circle shadow-lg"
+              style="max-width: 320px; width: 100%"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center mb-5">Education</h2>
+
+        <div class="row g-4 justify-content-center">
+          <div class="col-lg-8">
+            <div class="card border-0 shadow-sm mb-4">
+              <div class="card-body">
+                <div class="text-center mb-3">
+                  <img
+                    src="images/northeastern-university-logo.png"
+                    alt="Northeastern University logo"
+                    style="height: 60px"
+                  />
+                </div>
+                <h3 class="card-title">Master of Science in Computer Science</h3>
+                <p class="text-muted">Northeastern University, Boston, MA</p>
+                <p class="text-muted small">Sep 2025 - Apr 2027</p>
+                <p class="fw-bold text-primary">GPA: 3.83/4.0</p>
+
+                <p class="small mb-2"><strong>Relevant Coursework:</strong></p>
+                <div class="d-flex flex-wrap gap-1">
+                  <span class="badge bg-light text-dark border">Programming Design Paradigm</span>
+                  <span class="badge bg-light text-dark border">Algorithms</span>
+                  <span class="badge bg-light text-dark border">Data Processing and Management</span>
+                  <span class="badge bg-light text-dark border">Web Development</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="card border-0 shadow-sm">
+              <div class="card-body">
+                <div class="text-center mb-3">
+                  <img
+                    src="images/pune-university-logo.png"
+                    alt="Savitribai Phule Pune University logo"
+                    style="height: 60px"
+                  />
+                </div>
+                <h3 class="card-title">
+                  Bachelor of Engineering in Information Technology with Honors in Data Science
+                </h3>
+                <p class="text-muted">Savitribai Phule Pune University, Pune, India</p>
+                <p class="text-muted small">Aug 2019 - Sep 2023</p>
+                <p class="fw-bold text-primary">GPA: 3.83/4.0</p>
+
+                <p class="small mb-2"><strong>Relevant Coursework:</strong></p>
+                <div class="d-flex flex-wrap gap-1">
+                  <span class="badge bg-light text-dark border">Data Structures and Algorithms</span>
+                  <span class="badge bg-light text-dark border">Object-Oriented Programming</span>
+                  <span class="badge bg-light text-dark border">Software Engineering</span>
+                  <span class="badge bg-light text-dark border">Database Management Systems</span>
+                  <span class="badge bg-light text-dark border">Operating Systems</span>
+                  <span class="badge bg-light text-dark border">Machine Learning</span>
+                  <span class="badge bg-light text-dark border">Deep Learning</span>
+                  <span class="badge bg-light text-dark border">Data Science and Big Data</span>
+                  <span class="badge bg-light text-dark border">Web Application Development</span>
+                  <span class="badge bg-light text-dark border">Human-Computer Interaction</span>
+                  <span class="badge bg-light text-dark border">Cybersecurity</span>
+                  <span class="badge bg-light text-dark border">Development and Operations</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-5">Technical Skills</h2>
+
+        <div class="row g-4 justify-content-center">
+          <div class="col-lg-10">
+            <div class="skill-section mb-4">
+              <h3 class="mb-3">Programming & Analytics</h3>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge bg-light text-dark border">Python</span>
+                <span class="badge bg-light text-dark border">Java</span>
+                <span class="badge bg-light text-dark border">R</span>
+                <span class="badge bg-light text-dark border">SQL</span>
+                <span class="badge bg-light text-dark border">JavaScript</span>
+                <span class="badge bg-light text-dark border">Pandas</span>
+                <span class="badge bg-light text-dark border">NumPy</span>
+                <span class="badge bg-light text-dark border">Matplotlib</span>
+                <span class="badge bg-light text-dark border">Seaborn</span>
+                <span class="badge bg-light text-dark border">Jupyter Notebook</span>
+              </div>
+            </div>
+
+            <div class="skill-section mb-4">
+              <h3 class="mb-3">Data Visualization & BI</h3>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge bg-light text-dark border">Tableau</span>
+                <span class="badge bg-light text-dark border">Power BI</span>
+                <span class="badge bg-light text-dark border">Streamlit</span>
+              </div>
+            </div>
+
+            <div class="skill-section mb-4">
+              <h3 class="mb-3">Databases & Search</h3>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge bg-light text-dark border">PostgreSQL</span>
+                <span class="badge bg-light text-dark border">MySQL</span>
+                <span class="badge bg-light text-dark border">MongoDB</span>
+                <span class="badge bg-light text-dark border">Google BigQuery</span>
+                <span class="badge bg-light text-dark border">OpenSearch</span>
+              </div>
+            </div>
+
+            <div class="skill-section mb-4">
+              <h3 class="mb-3">Data Engineering & Automation</h3>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge bg-light text-dark border">ETL Pipelines</span>
+                <span class="badge bg-light text-dark border">Event-Driven Architectures</span>
+                <span class="badge bg-light text-dark border">Apache Kafka</span>
+                <span class="badge bg-light text-dark border">Azure Event Hub</span>
+                <span class="badge bg-light text-dark border">Node-RED</span>
+                <span class="badge bg-light text-dark border">Litmus Edge</span>
+                <span class="badge bg-light text-dark border">Schema Design</span>
+                <span class="badge bg-light text-dark border">Data Transformation</span>
+              </div>
+            </div>
+
+            <div class="skill-section mb-4">
+              <h3 class="mb-3">Test Automation and Quality Assurance Tools</h3>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge bg-light text-dark border">Selenium</span>
+                <span class="badge bg-light text-dark border">Pytest</span>
+              </div>
+            </div>
+
+            <div class="skill-section mb-4">
+              <h3 class="mb-3">DevOps & Cloud</h3>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge bg-light text-dark border">Docker</span>
+                <span class="badge bg-light text-dark border">Kubernetes</span>
+                <span class="badge bg-light text-dark border">Azure</span>
+                <span class="badge bg-light text-dark border">Git</span>
+                <span class="badge bg-light text-dark border">Jenkins</span>
+                <span class="badge bg-light text-dark border">CI/CD Pipelines</span>
+                <span class="badge bg-light text-dark border">OpenTelemetry</span>
+              </div>
+            </div>
+
+            <div class="skill-section">
+              <h3 class="mb-3">Web Development</h3>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge bg-light text-dark border">HTML</span>
+                <span class="badge bg-light text-dark border">CSS</span>
+                <span class="badge bg-light text-dark border">React</span>
+                <span class="badge bg-light text-dark border">Node.js</span>
+                <span class="badge bg-light text-dark border">Express</span>
+              </div>
+            </div>
+
+            <div class="skill-section">
+              <h3 class="mb-3">AI & Generative AI</h3>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge bg-light text-dark border">LLM Integration</span>
+                <span class="badge bg-light text-dark border">MCP (Model Context Protocol)</span>
+                <span class="badge bg-light text-dark border">AI Agents</span>
+                <span class="badge bg-light text-dark border">Semantic Search</span>
+                <span class="badge bg-light text-dark border">Prompt Engineering</span>
+                <span class="badge bg-light text-dark border">RAG Systems</span>
+                <span class="badge bg-light text-dark border">Vector Databases</span>
+              </div>
+            </div>
+
+            <div class="skill-section">
+              <h3 class="mb-3">Search & Analytics</h3>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge bg-light text-dark border">OpenSearch</span>
+                <span class="badge bg-light text-dark border">Elasticsearch</span>
+                <span class="badge bg-light text-dark border">Semantic Indexing</span>
+                <span class="badge bg-light text-dark border">Full-Text Search</span>
+                <span class="badge bg-light text-dark border">Query Optimization</span>
+              </div>
+            </div>
+
+            <div class="skill-section">
+              <h3 class="mb-3">Tools & Platforms</h3>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge bg-light text-dark border">Gong</span>
+                <span class="badge bg-light text-dark border">Salesforce</span>
+                <span class="badge bg-light text-dark border">Jira</span>
+                <span class="badge bg-light text-dark border">Tableau</span>
+                <span class="badge bg-light text-dark border">Power BI</span>
+                <span class="badge bg-light text-dark border">Git</span>
+                <span class="badge bg-light text-dark border">GitHub</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center mb-5">Languages</h2>
+        <div class="row g-3 justify-content-center">
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm">
+              <div class="card-body d-flex justify-content-between align-items-center">
+                <span class="fw-semibold">English</span>
+                <span class="badge bg-light text-dark">Professional Proficiency</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm">
+              <div class="card-body d-flex justify-content-between align-items-center">
+                <span class="fw-semibold">Hindi</span>
+                <span class="badge bg-light text-dark">Native</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card border-0 shadow-sm">
+              <div class="card-body d-flex justify-content-between align-items-center">
+                <span class="fw-semibold">Marathi</span>
+                <span class="badge bg-light text-dark">Native</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-5">Key Achievements</h2>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm text-center">
+              <div class="card-body">
+                <div class="mb-3 text-primary fs-1">📄</div>
+                <h3 class="card-title">IEEE Publication</h3>
+                <p class="card-text text-muted small">AR Snipping Tool Research</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm text-center">
+              <div class="card-body">
+                <div class="mb-3 text-primary fs-1">⭐</div>
+                <h3 class="card-title">PTC Applause (3x)</h3>
+                <p class="card-text text-muted small">Excellence in delivery</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm text-center">
+              <div class="card-body">
+                <div class="mb-3 text-primary fs-1">☁️</div>
+                <h3 class="card-title">Azure Certified</h3>
+                <p class="card-text text-muted small">AZ-900 Fundamentals</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm text-center">
+              <div class="card-body">
+                <div class="mb-3 text-primary fs-1">📊</div>
+                <h3 class="card-title">Google BI Certified</h3>
+                <p class="card-text text-muted small">BI Professional</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm text-center">
+              <div class="card-body">
+                <div class="mb-3 text-primary fs-1">©️</div>
+                <h3 class="card-title">Copyright Holder</h3>
+                <p class="card-text text-muted small">ScrapDeal App</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm text-center">
+              <div class="card-body">
+                <div class="mb-3 text-primary fs-1">🏆</div>
+                <h3 class="card-title">8th Rank Holder</h3>
+                <p class="card-text text-muted small">Pune University</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-light" id="contact">
+      <div class="container">
+        <h2 class="text-center mb-5">Get In Touch</h2>
+        <div class="row g-4 justify-content-center">
+          <div class="col-lg-5">
+            <div class="card border-0 shadow-sm h-100">
+              <div class="card-body">
+                <h3 class="mb-4">Contact Information</h3>
+
+                <div class="mb-3 d-flex align-items-start">
+                  <div class="me-3 text-primary fs-5">✉️</div>
+                  <div>
+                    <h4 class="mb-1 small text-muted">Email</h4>
+                    <a href="mailto:avachat.pr@northeastern.edu">avachat.pr@northeastern.edu</a>
+                  </div>
+                </div>
+
+                <div class="d-flex align-items-start">
+                  <div class="me-3 text-primary fs-5">📍</div>
+                  <div>
+                    <h4 class="mb-1 small text-muted">Location</h4>
+                    <p class="mb-0">Boston, Massachusetts</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="card border-0 shadow-sm h-100">
+              <div class="card-body">
+                <h3 class="mb-4 text-center">Connect With Me</h3>
+
+                <div class="d-grid gap-2 mb-4">
+                  <a
+                    href="https://linkedin.com/in/prajakta-avachat"
+                    class="btn btn-outline-primary"
+                    target="_blank"
+                    >LinkedIn</a
+                  >
+                  <a
+                    href="https://github.com/prajakta2801"
+                    class="btn btn-outline-dark"
+                    target="_blank"
+                    >GitHub</a
+                  >
+                </div>
+
+                <hr />
+
+                <div class="text-center">
+                  <p class="text-muted small mb-3">Download my resume:</p>
+                  <a
+                    href="documents/Resume_Prajakta_Avachat.pdf"
+                    class="btn btn-primary w-100"
+                    download
+                    >Download Resume (PDF)</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Floating Dark Mode Toggle -->
+    <button id="darkModeBtn" class="dark-mode-toggle" title="Toggle Dark Mode">☀️</button>
+
+    <footer class="bg-dark text-white py-4">
+      <div class="container text-center">
+        <p class="mb-0">&copy; Prajakta Avachat. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+      // Animated background particles
+      function createParticles() {
+        const canvas = document.createElement('canvas');
+        canvas.style.cssText = 'position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none;';
+        document.body.appendChild(canvas);
+
+        const ctx = canvas.getContext('2d');
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+
+        const particles = [];
+        const particleCount = 50;
+
+        for (let i = 0; i < particleCount; i++) {
+          particles.push({
+            x: Math.random() * canvas.width,
+            y: Math.random() * canvas.height,
+            vx: (Math.random() - 0.5) * 1,
+            vy: (Math.random() - 0.5) * 1,
+            size: Math.random() * 2 + 1,
+            opacity: Math.random() * 0.5 + 0.2
+          });
+        }
+
+        function animate() {
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          ctx.fillStyle = 'rgba(129, 140, 248, 0.5)';
+
+          particles.forEach(p => {
+            p.x += p.vx;
+            p.y += p.vy;
+
+            if (p.x < 0) p.x = canvas.width;
+            if (p.x > canvas.width) p.x = 0;
+            if (p.y < 0) p.y = canvas.height;
+            if (p.y > canvas.height) p.y = 0;
+
+            ctx.globalAlpha = p.opacity;
+            ctx.fillRect(p.x, p.y, p.size, p.size);
+          });
+
+          ctx.globalAlpha = 1;
+          requestAnimationFrame(animate);
+        }
+
+        animate();
+
+        window.addEventListener('resize', () => {
+          canvas.width = window.innerWidth;
+          canvas.height = window.innerHeight;
+        });
+      }
+
+      createParticles();
+    </script>
+  </body>
+</html>

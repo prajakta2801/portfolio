@@ -1,0 +1,29 @@
+{
+  "name": "prajakta-avachat-portfolio",
+  "version": "1.0.0",
+  "description": "Professional portfolio website for Prajakta Prasad Avachat",
+  "type": "module",
+  "main": "index.html",
+  "scripts": {
+    "format": "prettier --write \"**/*.{html,css,js,json,md}\"",
+    "lint": "eslint js/**/*.js",
+    "lint:fix": "eslint js/**/*.js --fix"
+  },
+  "keywords": [
+    "portfolio",
+    "software-developer",
+    "qa-engineer",
+    "data-analyst"
+  ],
+  "author": "Prajakta Prasad Avachat <avachat.pr@northeastern.edu>",
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^8.50.0",
+    "prettier": "^3.0.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/prajakta2801/web-development.git"
+  },
+  "homepage": "https://prajakta2801.github.io/web-development/project-1-personal-website"
+}
