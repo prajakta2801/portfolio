@@ -1,50 +1,40 @@
 # Professional Portfolio Website
 
 **Author:** Prajakta Prasad Avachat  
-**NUID:** 002528450  
 **Email:** avachat.pr@northeastern.edu  
-**Course:** CS 5610 - Web Development  
-**Semester:** Spring 2026  
-**Course Link:** https://johnguerra.co/classes/webDevelopment_spring_2025/
+**GitHub:** [@prajakta2801](https://github.com/prajakta2801)
 
 ---
 
-## 🎯 Project Objective
+## 🎯 About This Portfolio
 
-This project is a professional portfolio website designed to showcase my educational background, technical skills, professional experience, and key achievements. The website serves as a comprehensive digital resume for potential employers, recruiters, and collaborators.
+This is a professional portfolio website showcasing my educational background, technical skills, professional experience, and key achievements. It serves as a comprehensive digital presence for potential employers, recruiters, and collaborators.
 
-**Design Document:** [View Design Document](design-document.md)
+**Key Features:**
 
-**Key Goals:**
-
-- Present professional information in a clean, accessible format
-- Demonstrate web development skills (HTML5, CSS3, JavaScript, Bootstrap 5)
-- Showcase technical competencies through organized skill categories
-- Provide easy access to resume and contact information
-- Maintain responsive design across all devices
-
----
-
-## 📸 Screenshot
-
-![Portfolio Homepage Screenshot](https://prajakta2801.github.io/web-development/project-1-personal-website/images/portfolio.png)
-
-_Homepage featuring quote banner, hero section with photo, education, skills, and contact information_
+- 📄 **Home** - Profile overview with education and skills
+- 💼 **Experience** - Professional work timeline and positions
+- 🛠️ **Projects** - Technical projects and achievements
+- 🏆 **Certifications** - Awards, publications, and credentials
+- 🌙 **Dark Mode** - Toggle between light and dark themes
+- 📱 **Responsive Design** - Works seamlessly on all devices
+- ⚡ **Fast Performance** - Optimized loading and smooth interactions
 
 ---
 
-## 🎥 Video Demo
+## 📸 Screenshots
 
-**Video Presentation:**  
-[Click here to watch the video](https://drive.google.com/file/d/1-SXUevZtiKyZjnDLzAQ1q0QTUQizQ0Rl/view?usp=sharing)
+![Portfolio Homepage](images/portfolio.png)
 
-_3-minute narrated walkthrough of the portfolio website_
+_Homepage featuring hero section with profile photo, education, skills, and contact information_
 
 ---
 
-## 🚀 Live Demo
+## 🚀 Live Portfolio
 
-**Deployed URL:** https://prajakta2801.github.io/web-development/project-1-personal-website/
+**Visit:** https://prajakta2801.github.io/portfolio/
+
+The website is live and deployed on GitHub Pages!
 
 ---
 
@@ -109,184 +99,75 @@ portfolio/
 
 ---
 
-## 🏗️ Build Instructions
+## 🏗️ Setup & Development
 
-### Installation Steps
-
-#### 1. Get the Code
+### Clone the Repository
 
 ```bash
-git clone https://github.com/prajakta2801/web-development.git
-cd web-development/project-1-personal-website
+git clone https://github.com/prajakta2801/portfolio.git
+cd portfolio
 ```
 
-#### 2. Install Dependencies
+### Install Dependencies
 
 ```bash
 npm install
 ```
 
-#### 3. Format Code
+### Run Locally
 
+**Option A: Using Python**
+
+```bash
+python -m http.server 8000
+```
+
+**Option B: Using Node.js**
+
+```bash
+npx http-server -p 8000
+```
+
+**Option C: VS Code Live Server**
+
+- Right-click `index.html` → "Open with Live Server"
+
+Then open: `http://localhost:8000`
+
+### Development Commands
+
+**Format code:**
 ```bash
 npm run format
 ```
 
-#### 4. Run Linting
-
+**Lint JavaScript:**
 ```bash
 npm run lint
 ```
 
-#### 5. Add Required Files
+---
 
-**Images** (place in `images/` folder):
+## 🌐 Deployment
 
-- `profile.jpeg` - The professional photo 
-- `northeastern-university-logo.png` - NEU logo 
-- `pune-university-logo.png` - Pune University logo 
-- `screenshot.png` - Homepage screenshot 
+This portfolio is automatically deployed to GitHub Pages on every push to the `main` branch.
 
-**Resume** (place in `resume/` folder):
+**Live URL:** https://prajakta2801.github.io/portfolio/
 
-- `Resume_Prajakta_Avachat.pdf` - Your resume PDF
-
-#### 6. View the Website
-
-**Option A: Direct Opening**
-
-- Double-click `index.html`
-
-**Option B: Local Server (Recommended)**
-
-```bash
-# Python
-python -m http.server 8000
-
-# Node.js
-npx http-server -p 8000
-
-# VS Code Live Server
-# Right-click index.html → Open with Live Server
-```
-
-Navigate to: `http://localhost:8000`
-
-#### 7. Validate Code
-
-**HTML Validation:**
-
-- Visit: https://validator.w3.org/nu/
-- Upload each HTML file
-- Should show: 0 errors, 0 warnings
-
-**JavaScript Validation:**
-
-```bash
-npm run lint
-# Expected: 0 errors
-```
+Changes are live within seconds of pushing to GitHub!
 
 ---
 
-## 🚀 Deployment to GitHub Pages
+## 📝 License
 
-1. **Initialize Git repository**
-
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial commit"
-   ```
-
-2. **Create GitHub repository**
-   - Go to github.com
-   - Click "New repository"
-   - Name it: `portfolio`
-
-3. **Push to GitHub**
-
-   ```bash
-   git remote add origin https://github.com/prajakta2801/web-development.git
-   git branch -M main
-   git push -u origin main
-   ```
-
-4. **Enable GitHub Pages**
-   - Go to repository Settings
-   - Click "Pages" in sidebar
-   - Source: Deploy from branch
-   - Branch: `main`, folder: `/ (root)`
-   - Click "Save"
-
-5. **Access your site**
-   - Wait 2-5 minutes for deployment
-   - Visit: `https://prajakta2801.github.io/web-development/project-1-personal-website/`
+MIT License - feel free to fork and customize!
 
 ---
 
-## 🤖 Use of Generative AI Tools
+## 📧 Contact
 
-### Tool Information
+Have questions or want to collaborate? Reach out!
 
-**AI Platform:** Claude (Anthropic)  
-**Model:** Claude 3.5 Sonnet  
-**Version:** claude-sonnet-3-5-20241022  
-**Date:** January 2026
-
----
-
-### Scope of AI Usage
-
-**AI-Generated Content:** `certifications.html` (third HTML page requirement)
-
-**Manually Coded:** `index.html`, `experience.html`, `projects.html`, all CSS, all JavaScript
-
----
-
-### Prompt Engineering
-
-The following prompt was provided to generate the certifications page structure:
-
-```
-Create a professional certifications and awards page using Bootstrap 5. Include:
-- Professional certifications (Microsoft AZ-900, Google BI Certificate)
-- Publications (IEEE paper, Government of India copyright)
-- Awards (PTC Applause 3x, University rank)
-- Skills competency bars with percentage indicators
-
-Requirements: Responsive design, professional card layouts, icons,
-animated progress bars, consistent with existing portfolio styling.
-```
-
----
-
-### AI Output
-
-The AI generated the following components for `certifications.html`:
-
-1. **Page Structure** - HTML5 semantic layout with Bootstrap 5 grid system
-2. **Component Design** - Card-based layouts for certifications, awards, and publications
-3. **Visual Elements** - Emoji icons, badge designs, progress bar implementations
-4. **Responsive Framework** - Mobile-first grid using Bootstrap classes
-5. **Interactive Features** - CSS hover effects and progress bar styling
-
----
-
-### Human Contributions
-
-All content and refinements were provided manually:
-
-1. **Content Accuracy** - All certification details, dates, and descriptions are factual
-2. **Navigation Integration** - Navbar updated to match site-wide navigation pattern
-3. **Metadata** - Added appropriate meta tags for SEO and accessibility
-4. **Style Consistency** - Adjusted colors and spacing to align with portfolio theme
-5. **Quality Assurance** - Verified information accuracy and responsive behavior
-
----
-
-### Academic Integrity Statement
-
-All credentials, achievements, and qualifications listed on this portfolio are authentic and verifiable. AI was utilized solely for HTML/CSS structure generation.
-
----
+- **Email:** avachat.pr@northeastern.edu
+- **GitHub:** [@prajakta2801](https://github.com/prajakta2801)
+- **Portfolio:** https://prajakta2801.github.io/portfolio/
